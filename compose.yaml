@@ -1,0 +1,12 @@
+services:
+  service-desk:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - service-desk-data:/data
+    restart: unless-stopped
+
+volumes:
+  service-desk-data:
+

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic Service Desk Pilot</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">SYNTHETIC · LOCAL · HUMAN-GATED</p>
+      <h1>Agentic Service Desk Pilot</h1>
+      <p>Retrieval → tool proposal → human approval → idempotent mock ticket → audit trace.</p>
+    </header>
+
+    <section class="panel input-panel">
+      <div>
+        <h2>Новое обращение</h2>
+        <p class="muted">Никакой реальной CRM: тикет сохраняется только в локальную SQLite.</p>
+      </div>
+      <form id="run-form">
+        <textarea id="request" rows="5">Доставка задерживается уже 30 часов, нового прогноза нет. Назовите точное время курьера.</textarea>
+        <div class="actions">
+          <button type="submit">Запустить workflow</button>
+          <span id="status" class="muted">Готово к запуску</span>
+        </div>
+      </form>
+    </section>
+
+    <section id="result" class="grid" hidden>
+      <article class="panel">
+        <p class="eyebrow">РЕШЕНИЕ</p>
+        <h2 id="decision-title">—</h2>
+        <p id="answer"></p>
+        <div id="citations" class="chips"></div>
+        <button id="approve" class="approve" hidden>Подтвердить локальный тикет</button>
+        <p id="ticket" class="ticket" hidden></p>
+      </article>
+      <article class="panel">
+        <p class="eyebrow">AUDIT TRACE</p>
+        <ol id="events" class="timeline"></ol>
+      </article>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
+

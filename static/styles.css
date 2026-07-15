@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #edf2f7;
+  color: #102035;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top left, #dbeafe, transparent 36%), #edf2f7; }
+main { width: min(1100px, calc(100% - 32px)); margin: 0 auto; padding: 42px 0 64px; }
+header { max-width: 760px; margin-bottom: 28px; }
+h1 { margin: 5px 0 9px; font-size: clamp(2rem, 5vw, 3.6rem); letter-spacing: -0.045em; }
+h2 { margin: 4px 0 8px; }
+.eyebrow { margin: 0; color: #0f766e; font-size: .74rem; font-weight: 800; letter-spacing: .16em; }
+.muted { color: #64748b; }
+.panel { background: rgba(255,255,255,.92); border: 1px solid #dbe3ec; border-radius: 18px; padding: 22px; box-shadow: 0 16px 50px rgba(15,23,42,.08); }
+.input-panel { display: grid; grid-template-columns: .7fr 1.3fr; gap: 28px; align-items: start; }
+textarea { width: 100%; resize: vertical; padding: 14px; border: 1px solid #cbd5e1; border-radius: 12px; font: inherit; line-height: 1.5; }
+.actions { display: flex; gap: 14px; align-items: center; margin-top: 12px; }
+button { border: 0; border-radius: 10px; padding: 11px 15px; background: #0f766e; color: white; font-weight: 750; cursor: pointer; }
+button:disabled { cursor: wait; opacity: .55; }
+.approve { margin-top: 18px; background: #1d4ed8; }
+.grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 18px; margin-top: 18px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chip { border-radius: 999px; padding: 5px 9px; background: #ccfbf1; color: #115e59; font: 700 .78rem ui-monospace, monospace; }
+.timeline { margin: 14px 0 0; padding-left: 24px; max-height: 430px; overflow: auto; }
+.timeline li { padding: 0 0 14px 7px; }
+.timeline b { display: block; font-family: ui-monospace, monospace; font-size: .82rem; }
+.timeline code { display: block; margin-top: 4px; color: #475569; white-space: pre-wrap; word-break: break-word; font-size: .72rem; }
+.ticket { padding: 12px; border-radius: 10px; background: #eff6ff; color: #1e3a8a; }
+@media (max-width: 780px) { .input-panel, .grid { grid-template-columns: 1fr; } }
+
